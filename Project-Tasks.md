@@ -1,7 +1,7 @@
 ## Legend
-[X] Marks a task as done.
-[IN PROGRESS] Marks a task as half done.
-[  ] Marks a task as not done.
+* [X] Marks a task as done.
+* [IN PROGRESS] Marks a task as half done.
+* [  ] Marks a task as not done.
 
 
 ### Project Tasks For Week 2 (March 6 - 12)
