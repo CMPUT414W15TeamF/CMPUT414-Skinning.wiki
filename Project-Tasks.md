@@ -27,4 +27,4 @@
 4. [ ] [IN PROGRESS] Skin these characters using default LBS. Make a short report on findings to later be used as a base for comparison against other techniques. This should include test models chosen, results of skinning the test models, screenshots, problems noticed or possible improvements.
 
 5. [X] Decide on changes to be made for next set of testing. This could either be modifications to the LBS algorithm, or completely switching it out and using a new algorithm. Make a list of 4 possible experiments
-to try.
+to try, accessible [here](Algorithm-Changes).
