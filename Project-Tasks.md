@@ -1,6 +1,6 @@
 ## Legend
 * [X] Marks a task as done.
-* [IN PROGRESS] Marks a task as half done.
+* [ ] [IN PROGRESS] Marks a task as half done.
 * [ ] Marks a task as not done.
 
 
