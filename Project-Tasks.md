@@ -5,15 +5,17 @@
 
 
 ### Project Tasks For Week 2 (March 6 - 12)
-1. [ ] Get Pinocchio compiling (by Saturday, March 6). If unable to do so, emergency meeting for a change of plans.
+1. [ ] Look to see if there's any automatic rigging scripts for either blender and 3DS max. Decide on either 3DS max or blender. Do by Saturday evening, March 6, 2015.
 
-2. [ ] Find a metric to measure quality other than human perception. Do by Saturday.
+2. [ ] Find metrics to measure quality other than human perception. 
 
-3. [ ] If the code is able to compile, change the spot in the code we think is the LBS algorithm to see if we were right. Slightly modifying the algorithm should produce messed up results.
+3. [ ] Create a test model cylinder in either 3ds max or blender. Create a skeleton for it, and embed it manually. This will be our base testing subject. 
 
-4. [ ] Set up the wiki in the github repo to put our progress in and to show the TA updates. This should be done by Friday, March 5.	
+4. [X] Set up the wiki in the github repo to put our progress in and to show the TA updates. This should be done by Friday, March 5.	
 
-5. [ ] Obtain evidence of some of the defects of Linear Blend Skinning by: skinning one of the test models using Pinocchio (default version), then take screen shots of the collapsing joints / candy wrappers observed. This should be done by Tuesday, March 9. Each member should be using the model they chose during last week's project tasks.
+5. [ ] Obtain evidence of some of the defects of Linear Blend Skinning by skinning the test cylinder model and then take screen shots of the collapsing joints / candy wrappers observed. This should be done by Tuesday, March 9. 
+
+6. [ ]  Begin coding. Create stub functions we think will be needed, and try implementing a function that given a mesh and a skeleton, finds all the vertices of the mesh and all the bones / joints of the skeleton.
 
 
 ### Project Tasks For Week 1 (March 2 - 5)
