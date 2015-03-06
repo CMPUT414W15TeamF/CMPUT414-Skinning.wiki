@@ -5,6 +5,18 @@
 
 
 ### Project Tasks For Week 2 (March 6 - 12)
+1. [X] Get Pinocchio compiling (by Saturday, March 6). If unable to do so, emergency meeting for a change of plans.
+
+2. [ ] Find a metric to measure quality other than human perception. Do by Saturday.
+
+3. [X] If the code is able to compile, change the spot in the code we think is the LBS algorithm to see if we were right. Slightly modifying the algorithm should produce messed up results.
+
+4. [X] Set up the wiki in the github repo to put our progress in and to show the TA updates. This should be done by Friday, March 5.
+
+5. [ ] Obtain evidence of some of the defects of Linear Blend Skinning by: skinning one of the test models using Pinocchio (default version), then take screen shots of the collapsing joints / candy wrappers observed. This should be done by Tuesday, March 9. Each member should be using the model they chose during last week's project tasks.
+
+### OR 
+
 1. [ ] Look to see if there's any automatic rigging scripts for either blender and 3DS max. Decide on either 3DS max or blender. Do by Saturday evening, March 6, 2015.
 
 2. [ ] Find metrics to measure quality other than human perception. 
