@@ -34,11 +34,11 @@
 
 1. [X] Use pinocchio to skin a character. Each group member must skin one character and show the TA.
 
-2. [ ] [IN PROGRESS] Read over the code and understand what each module does. All members must do this. Then find the module(s) in which the character skinning is done (the code we’ll be modifying).
+2. [X] Read over the code and understand what each module does. All members must do this. Then find the module(s) in which the character skinning is done (the code we’ll be modifying).
 
 3. [X] Each member will choose one test model to be used for testing (4 models in total). Make sure they comply with input needed for pinocchio. Add them to the repo. 
 
-4. [ ] [IN PROGRESS] Skin these characters using default LBS. Make a short report on findings to later be used as a base for comparison against other techniques. This should include test models chosen, results of skinning the test models, screenshots, problems noticed or possible improvements.
+4. [ ] Skin these characters using default LBS. Make a short report on findings to later be used as a base for comparison against other techniques. This should include test models chosen, results of skinning the test models, screenshots, problems noticed or possible improvements.
 
 5. [X] Decide on changes to be made for next set of testing. This could either be modifications to the LBS algorithm, or completely switching it out and using a new algorithm. Make a list of 4 possible experiments
 to try, accessible [here](Algorithm-Changes).
