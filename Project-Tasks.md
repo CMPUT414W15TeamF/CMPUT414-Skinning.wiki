@@ -7,7 +7,8 @@
 ### Project Tasks For Week 2 (March 7 - 12)
 1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
 
-2. [ ] Find a metric to measure quality other than human perception. Do by Saturday.
+2. [ ] Find a metric to measure quality other than human perception. Do by Saturday. Ideas: performance, ie. time taken for skinning; mesh comparison using tool Polymeco [Silva et al. 2005] to measure the geometric
+and normal deviation between each of the meshes generated.
 
 3. [X] If the code is able to compile, change the spot in the code we think is the LBS algorithm to see if we were right. Slightly modifying the algorithm should produce messed up results.
 
