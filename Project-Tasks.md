@@ -4,8 +4,8 @@
 * [ ] Marks a task as not done.
 
 
-### Project Tasks For Week 2 (March 6 - 12)
-1. [X] Get Pinocchio compiling (by Saturday, March 6). If unable to do so, emergency meeting for a change of plans.
+### Project Tasks For Week 2 (March 7 - 12)
+1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
 
 2. [ ] Find a metric to measure quality other than human perception. Do by Saturday.
 
@@ -30,7 +30,7 @@
 6. [ ]  Begin coding. Create stub functions we think will be needed, and try implementing a function that given a mesh and a skeleton, finds all the vertices of the mesh and all the bones / joints of the skeleton.
 
 
-### Project Tasks For Week 1 (March 2 - 5)
+### Project Tasks For Week 1 (March 2 - 6)
 
 1. [X] Use pinocchio to skin a character. Each group member must skin one character and show the TA.
 
@@ -42,3 +42,5 @@
 
 5. [X] Decide on changes to be made for next set of testing. This could either be modifications to the LBS algorithm, or completely switching it out and using a new algorithm. Make a list of 4 possible experiments
 to try, accessible [here](Algorithm-Changes).
+
+The lab report on this week can be found [here](https://docs.google.com/a/ualberta.ca/document/d/1hW_Qb8Bh2U_vQin1wRPNeUzF6E1-_WQwzydetCWXSSA/edit).
