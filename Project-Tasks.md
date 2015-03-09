@@ -1,6 +1,8 @@
+## Progress
+For progress updates / reports on tasks, visit [this link.](https://docs.google.com/a/ualberta.ca/document/d/1hW_Qb8Bh2U_vQin1wRPNeUzF6E1-_WQwzydetCWXSSA/edit)
+
 ## Legend
 * [X] Marks a task as done.
-* [ ] [IN PROGRESS] Marks a task as half done.
 * [ ] Marks a task as not done.
 
 
@@ -20,7 +22,8 @@ and normal deviation between each of the meshes generated.
 
 1. [ ] Look to see if there's any automatic rigging scripts for either blender and 3DS max. Decide on either 3DS max or blender. Do by Saturday evening, March 6, 2015.
 
-2. [ ] Find metrics to measure quality other than human perception. 
+2. [ ] Find a metric to measure quality other than human perception. Do by Saturday. Ideas: performance, ie. time taken for skinning; mesh comparison using tool Polymeco [Silva et al. 2005] to measure the geometric
+and normal deviation between each of the meshes generated.
 
 3. [ ] Create a test model cylinder in either 3ds max or blender. Create a skeleton for it, and embed it manually. This will be our base testing subject. 
 
@@ -43,5 +46,3 @@ and normal deviation between each of the meshes generated.
 
 5. [X] Decide on changes to be made for next set of testing. This could either be modifications to the LBS algorithm, or completely switching it out and using a new algorithm. Make a list of 4 possible experiments
 to try, accessible [here](Algorithm-Changes).
-
-The lab report on this week can be found [here](https://docs.google.com/a/ualberta.ca/document/d/1hW_Qb8Bh2U_vQin1wRPNeUzF6E1-_WQwzydetCWXSSA/edit).
