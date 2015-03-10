@@ -11,7 +11,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 2. [ ] Integrate a blending weight, so that we will be able to blend the results of linear blend skinning with that of dual quaternion skinning.
 
-3. [ ]
+3. [ ] Try to identify knee, shoulder, and elbow joints on a skeleton. Then, only apply the blended result of dual quaternion skinning + LBS on those joints, while using LBS on other joints.
 
 4. [ ] 
 
