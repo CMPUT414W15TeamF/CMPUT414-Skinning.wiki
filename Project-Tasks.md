@@ -6,17 +6,28 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 * [ ] Marks a task as not done.
 
 
-### Project Tasks For Week 2 (March 7 - 12)
+### Project Tasks For Week 3 (March 15 - 21)
+1. [ ] Implement dual quaternion skinning.
+
+2. [ ] Integrate a blending weight, so that we will be able to blend the results of linear blend skinning with that of dual quaternion skinning.
+
+3. [ ]
+
+4. [ ] 
+
+5. [ ] 
+
+### Project Tasks For Week 2 (March 7 - 14)
 1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
 
 2. [ ] Find a metric to measure quality other than human perception. Do by Saturday. Ideas: performance, ie. time taken for skinning; mesh comparison using tool Polymeco [Silva et al. 2005] to measure the geometric
-and normal deviation between each of the meshes generated.
+and normal deviation between each of the meshes generated. Code in this / these metrics(s) (eg. if skinning time is a metric, modify the code to record skinning time and output it).
 
-3. [X] If the code is able to compile, change the spot in the code we think is the LBS algorithm to see if we were right. Slightly modifying the algorithm should produce messed up results.
+3. [X]  If the code is able to compile, change the spot in the code we think is the LBS algorithm to see if we were right. Slightly modifying the algorithm should produce messed up results. Take a screenshot of the changed code and the resulting effect.
 
-4. [X] Set up the wiki in the github repo to put our progress in and to show the TA updates. This should be done by Friday, March 5.
+4. [ ] Decide on one of the algorithm changes from last week, and modifying the code to implement it. Record the results, and write what changes to the algorithm were made.
 
-5. [ ] Obtain evidence of some of the defects of Linear Blend Skinning by: skinning one of the test models using Pinocchio (default version), then take screen shots of the collapsing joints / candy wrappers observed. This should be done by Tuesday, March 9. Each member should be using the model they chose during last week's project tasks.
+5. [ ] For each of the four test models, each member skins it, and takes screenshots at specific moments during the animation where candy wrapper artifacts are occurring. These moments should be predefined (maybe code to take a screenshots at specific times if possible?) These will be the base images used for comparison. This should be done by Tuesday, March 9. Each member should be using the model they chose during last week's project tasks.
 
 ### OR 
 
