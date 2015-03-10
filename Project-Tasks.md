@@ -13,7 +13,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 3. [ ] Try to identify knee, shoulder, and elbow joints on a skeleton. Then, only apply the blended result of dual quaternion skinning + LBS on those joints, while using LBS on other joints.
 
-4. [ ] 
+4. [ ] Implement pausing pinocchio and showing the time during the animation so we can fairly compare different screenshots of different techniques.
 
 5. [ ] 
 
