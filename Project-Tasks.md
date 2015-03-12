@@ -7,7 +7,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 
 ### Project Tasks For Week 3 (March 15 - 21)
-1. [ ] Implement dual quaternion skinning.
+1. [ ] Try to implement dual quaternion skinning.
 
 2. [ ] Integrate a blending weight, so that we will be able to blend the results of linear blend skinning with that of dual quaternion skinning.
 
@@ -15,7 +15,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 4. [ ] Implement pausing pinocchio and showing the time during the animation so we can fairly compare different screenshots of different techniques.
 
-5. [ ] 
+5. [ ] Implement setting fixed camera angles to also use for fare comparisons.
 
 ### Project Tasks For Week 2 (March 7 - 14)
 1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
