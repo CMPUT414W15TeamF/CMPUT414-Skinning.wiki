@@ -11,3 +11,4 @@
 * [http://www.scriptspot.com/3ds-max/scripts/lh-auto-rig](http://www.scriptspot.com/3ds-max/scripts/lh-auto-rig)
 * [http://www.scriptspot.com/3ds-max/scripts/autoweight-automatic-skinning-tool-for-3ds-max](http://www.scriptspot.com/3ds-max/scripts/autoweight-automatic-skinning-tool-for-3ds-max)
 * [http://www.scriptspot.com/3ds-max/scripts/splinerig](http://www.scriptspot.com/3ds-max/scripts/splinerig)
+* [http://blenderartists.org/forum/showthread.php?241950-A-Script-to-Skin-a-Point-Cloud-(for-Blender-2-6x-or-Later)](http://blenderartists.org/forum/showthread.php?241950-A-Script-to-Skin-a-Point-Cloud-(for-Blender-2-6x-or-Later))
