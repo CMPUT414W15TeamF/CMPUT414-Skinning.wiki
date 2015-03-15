@@ -7,15 +7,15 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 
 ### Project Tasks For Week 3 (March 15 - 21)
-1. [ ] Meet with Nassim to go over dual quaternion skinning, then see if we can change pinocchio to use that instead. 
+1. [ ] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
 
-2. [ ] Integrate a blending weight, so that we will be able to blend the results of linear blend skinning with that of dual quaternion skinning.
+2. [ ] Even if dual quaternion skinning isn't looking great, find a way to blend the results of linear blend skinning with that of dual quaternion skinning. 
 
-3. [ ] Try to identify knee, shoulder, and elbow joints on a skeleton. Then, only apply the blended result of dual quaternion skinning + LBS on those joints, while using LBS on other joints.
+3. [ ] Take a look through the scripts and programs we found looking around (list available at [https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available](https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available) ) and try them out to see if we can also use them for comparison, or learn something from their implementations.
 
-4. [ ] Implement pausing pinocchio and showing the time during the animation so we can fairly compare different screenshots of different techniques.
+4. [ ] Implement pausing pinocchio and / or showing the time during the animation so we can fairly compare different screenshots of different techniques. (Basically create a visible timer).
 
-5. [ ] Implement setting fixed camera angles to also use for fare comparisons.
+5. [ ] Implement setting fixed camera angles to use for fair a comparisons of LBS and our own changes.
 
 ### Project Tasks For Week 2 (March 7 - 14)
 1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
@@ -28,22 +28,6 @@ and normal deviation between each of the meshes generated. Code in this / these 
 4. [ ] Decide on one of the algorithm changes from last week, and modifying the code to implement it. Record the results, and write what changes to the algorithm were made.
 
 5. [ ] For each of the four test models, each member skins it, and takes screenshots at specific moments during the animation where candy wrapper artifacts are occurring. These moments should be predefined (maybe code to take a screenshots at specific times if possible?) These will be the base images used for comparison. This should be done by Tuesday, March 9. Each member should be using the model they chose during last week's project tasks.
-
-### OR 
-
-1. [ ] Look to see if there's any automatic rigging scripts for either blender and 3DS max. Decide on either 3DS max or blender. Do by Saturday evening, March 6, 2015.
-
-2. [ ] Find a metric to measure quality other than human perception. Do by Saturday. Ideas: performance, ie. time taken for skinning; mesh comparison using tool Polymeco [Silva et al. 2005] to measure the geometric
-and normal deviation between each of the meshes generated.
-
-3. [ ] Create a test model cylinder in either 3ds max or blender. Create a skeleton for it, and embed it manually. This will be our base testing subject. 
-
-4. [X] Set up the wiki in the github repo to put our progress in and to show the TA updates. This should be done by Friday, March 5.	
-
-5. [ ] Obtain evidence of some of the defects of Linear Blend Skinning by skinning the test cylinder model and then take screen shots of the collapsing joints / candy wrappers observed. This should be done by Tuesday, March 9. 
-
-6. [ ]  Begin coding. Create stub functions we think will be needed, and try implementing a function that given a mesh and a skeleton, finds all the vertices of the mesh and all the bones / joints of the skeleton.
-
 
 ### Project Tasks For Week 1 (March 2 - 6)
 
