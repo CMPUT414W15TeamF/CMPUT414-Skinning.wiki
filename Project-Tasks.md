@@ -7,7 +7,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 
 ### Project Tasks For Week 3 (March 15 - 21)
-1. [ ] Try to implement dual quaternion skinning.
+1. [ ] Meet with Nassim to go over dual quaternion skinning, then see if we can change pinocchio to use that instead. 
 
 2. [ ] Integrate a blending weight, so that we will be able to blend the results of linear blend skinning with that of dual quaternion skinning.
 
