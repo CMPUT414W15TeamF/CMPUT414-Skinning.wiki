@@ -7,7 +7,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 
 ### Project Tasks For Week 3 (March 15 - 21)
-1. [ ] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
+1. [X] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
 
 2. [ ] Even if dual quaternion skinning isn't looking great, find a way to blend the results of linear blend skinning with that of dual quaternion skinning. 
 
