@@ -1,5 +1,5 @@
-* [http://igl.ethz.ch/projects/fast/](http://igl.ethz.ch/projects/fast/)
-* [http://rodolphe-vaillant.fr/?e=31](http://rodolphe-vaillant.fr/?e=31)
+* [http://igl.ethz.ch/projects/fast/](http://igl.ethz.ch/projects/fast/) -- Couldn't get it to compile....
+* [http://rodolphe-vaillant.fr/?e=31](http://rodolphe-vaillant.fr/?e=31) 
 * [http://www.scriptspot.com/3ds-max/scripts/auto-mesh-skinning](http://www.scriptspot.com/3ds-max/scripts/auto-mesh-skinning)
 * [http://www.scriptspot.com/3ds-max/scripts/autoweight-automatic-skinning-tool-for-3ds-max](http://www.scriptspot.com/3ds-max/scripts/autoweight-automatic-skinning-tool-for-3ds-max)
 * pinocchio...
