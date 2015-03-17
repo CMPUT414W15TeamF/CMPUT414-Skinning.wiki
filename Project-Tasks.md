@@ -9,13 +9,13 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 ### Project Tasks For Week 3 (March 15 - 21)
 1. [X] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
 
-2. [ ] Even if dual quaternion skinning isn't looking great, find a way to blend the results of linear blend skinning with that of dual quaternion skinning. 
+2. [X] Even if dual quaternion skinning isn't looking great, find a way to blend the results of linear blend skinning with that of dual quaternion skinning. 
 
 3. [ ] Take a look through the scripts and programs we found looking around (list available at [https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available](https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available) ) and try them out to see if we can also use them for comparison, or learn something from their implementations.
 
 4. [ ] Implement pausing pinocchio and / or showing the time during the animation so we can fairly compare different screenshots of different techniques. (Basically create a visible timer).
 
-5. [ ] Implement setting fixed camera angles to use for fair a comparisons of LBS and our own changes.
+5. [ ] Implement setting fixed camera angles to use for fair comparisons of LBS and our own changes.
 
 ### Project Tasks For Week 2 (March 7 - 14)
 1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
