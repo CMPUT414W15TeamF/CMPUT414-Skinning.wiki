@@ -6,13 +6,13 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 * [ ] Marks a task as not done.
 
 ### Project Tasks For Week 3 (March 22 - 28)
-1. [ ] Run tests using LBS, DQS, and a mix of the two, and gather perceptual results (videos + screenshots).
+1. [ ] Run tests using LBS, DQS, and a mix of the two, and gather visual perceptual results (videos + screenshots).
 
 2. [ ] Run tests on a single computer to record the FPS for each algorithm.
 
-3. [ ]
+3. [ ] Play around with mixing LBS with DQS to find which setting gives the best results (eg. using 60% LBS result with 40% DQS result).
 
-4. [ ] 
+4. [ ] Continue timer and camera work if not quite done.
 
 5. [ ] 
 
