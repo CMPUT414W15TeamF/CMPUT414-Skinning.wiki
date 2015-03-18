@@ -5,6 +5,16 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 * [X] Marks a task as done.
 * [ ] Marks a task as not done.
 
+### Project Tasks For Week 3 (March 22 - 28)
+1. [ ] Run tests using LBS, DQS, and a mix of the two, and gather perceptual results (videos + screenshots).
+
+2. [ ] Run tests on a single computer to record the FPS for each algorithm.
+
+3. [ ]
+
+4. [ ] 
+
+5. [ ] 
 
 ### Project Tasks For Week 3 (March 15 - 21)
 1. [X] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
