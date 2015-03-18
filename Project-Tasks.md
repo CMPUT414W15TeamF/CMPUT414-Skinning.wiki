@@ -14,7 +14,7 @@ For progress updates / reports on tasks, visit [this link.](https://docs.google.
 
 4. [ ] Continue timer and camera work if not quite done.
 
-5. [ ] 
+5. [ ] Everyone run tests on their own model, and gather up the results for each which we can then put together in the lab report.
 
 ### Project Tasks For Week 3 (March 15 - 21)
 1. [X] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
