@@ -8,9 +8,9 @@ FRAPS
 * [ ] Marks a task as not done.
 
 ### Project Tasks For Week 3 (March 22 - 28)
-1. [ ] Run tests using LBS, DQS, and a mix of the two, and gather visual perceptual results (videos + screenshots).
+1. [ ] Run tests using LBS, DQS, and a mix of the two, and gather visual perceptual results (videos + screenshots) as well as the FPS.
 
-2. [ ] Run tests on a single computer to record the FPS for each algorithm.
+2. [ ] Perform small user study. Each member finds 3 people to show the different results to, they decide which looks better.
 
 3. [ ] Play around with mixing LBS with DQS to find which setting gives the best results (eg. using 60% LBS result with 40% DQS result).
 
