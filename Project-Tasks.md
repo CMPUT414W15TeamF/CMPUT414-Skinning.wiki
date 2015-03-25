@@ -14,7 +14,7 @@ FRAPS
 
 3. [ ] Play around with mixing LBS with DQS to find which setting gives the best results (eg. using 60% LBS result with 40% DQS result).
 
-4. [ ] Continue timer and camera work if not quite done.
+4. [X] Continue timer and camera work if not quite done.
 
 5. [ ] Everyone run tests on their own model, and gather up the results for each which we can then put together in the lab report.
 
@@ -23,11 +23,11 @@ FRAPS
 
 2. [X] Even if dual quaternion skinning isn't looking great, find a way to blend the results of linear blend skinning with that of dual quaternion skinning. 
 
-3. [ ] Take a look through the scripts and programs we found looking around (list available at [https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available](https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available) ) and try them out to see if we can also use them for comparison, or learn something from their implementations.
+3. [X] Take a look through the scripts and programs we found looking around (list available at [https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available](https://github.com/CMPUT414W15TeamF/CMPUT414-Skinning/wiki/Open-Source-Tools-Available) ) and try them out to see if we can also use them for comparison, or learn something from their implementations.
 
-4. [ ] Implement pausing pinocchio and / or showing the time during the animation so we can fairly compare different screenshots of different techniques. (Basically create a visible timer).
+4. [X] Implement pausing pinocchio and / or showing the time during the animation so we can fairly compare different screenshots of different techniques. (Basically create a visible timer).
 
-5. [ ] Implement setting fixed camera angles to use for fair comparisons of LBS and our own changes.
+5. [X] Implement setting fixed camera angles to use for fair comparisons of LBS and our own changes.
 
 ### Project Tasks For Week 2 (March 7 - 14)
 1. [X] Get Pinocchio compiling. If unable to do so, emergency meeting for a change of plans.
