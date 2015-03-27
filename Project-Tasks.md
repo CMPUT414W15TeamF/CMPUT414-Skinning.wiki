@@ -16,7 +16,7 @@ FRAPS
 
 4. [X] Continue timer and camera work if not quite done.
 
-5. [ ] Everyone run tests on their own model, and gather up the results for each which we can then put together in the lab report.
+5. [ ] Clean up and complete documentation, including instructions on how to use, and also list of files what were changed including description of what was changed.
 
 ### Project Tasks For Week 3 (March 15 - 21)
 1. [X] Meet with Nassim to go over dual quaternion skinning. Implement dual quaternion skinning in pinocchio (done), and fix the wierd artifacts happening, which may be the cause of some bugs.
