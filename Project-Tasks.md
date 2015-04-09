@@ -1,13 +1,16 @@
 ## Progress
-For progress updates / reports on tasks, visit [this link.](https://docs.google.com/a/ualberta.ca/document/d/1hW_Qb8Bh2U_vQin1wRPNeUzF6E1-_WQwzydetCWXSSA/edit)
+Weekly progress reports:
+* [Lab 6: Week 1 (March 2 - 6)](https://docs.google.com/a/ualberta.ca/document/d/1hW_Qb8Bh2U_vQin1wRPNeUzF6E1-_WQwzydetCWXSSA/edit)
+* [Lab 7: Week 2 (March 7 - 14)](https://docs.google.com/a/ualberta.ca/document/d/19pVwrBlAXLte3yqC1L_jLDREnaP8RwxopmMBAJaeheM/edit)
+* [Lab 8: Week 3 (March 15 - 21)](https://docs.google.com/a/ualberta.ca/document/d/1oBzXy6tH6AtVmkzZrjPkW_SEFiOFWAKgN6aAFbJFqIY/edit?usp=drive_web)
+* [Lab 9: Week 4 (March 22 - 28)](https://docs.google.com/a/ualberta.ca/document/d/1PS6OlweJM0A_yWjembBQPRI442m9dTtAsGZUCMx2heQ/edit)
 
-FRAPS
 
 ## Legend
 * [X] Marks a task as done.
 * [ ] Marks a task as not done.
 
-### Project Tasks For Week 3 (March 22 - 28)
+### Project Tasks For Week 4 (March 22 - 28)
 1. [X] Run tests using LBS, DQS, and a mix of the two, and gather visual perceptual results (videos + screenshots) as well as the FPS.
 
 2. [X] Perform small user study. Each member finds 3 people to show the different results to, they decide which looks better.
